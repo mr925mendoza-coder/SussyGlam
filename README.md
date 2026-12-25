@@ -25,3 +25,6 @@ Booking:
 Server:
 
 • Suzzy-Glam-Server.zip
+
+SussyGlam-Repo:
+https://github.com/mr925mendoza-coder/SussyGlam.git
